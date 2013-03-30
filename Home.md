@@ -2,3 +2,7 @@
 
 funKTionale is a library to add functional constructs and patterns to [Kotlin](http://kotlin.jetbrains.org). Right now funKTionale support function composition, partially applied functions and function currying. Other functional constructs will be added later
 
+## Documentation
+
+[Function composition]
+
