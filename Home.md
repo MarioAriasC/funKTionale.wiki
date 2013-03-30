@@ -4,5 +4,5 @@ funKTionale is a library to add functional constructs and patterns to [Kotlin](h
 
 ## Documentation
 
-[Function-composition]
+[Function composition](Function-composition)
 
