@@ -1,8 +1,8 @@
-Function composition is a technique that let us build new functions using existing functions as building blocks. Function composition is the base for more complex patterns
+Function composition is a technique that let us build new functions using existing functions as building blocks. Function composition is the base for more complex functional patterns
 
 ## ```andThen```
 
-the andThen extension function join two functions, using the result of the first function as parameter of the second one
+The andThen extension function join two functions, using the result of the first function as parameter of the second one
 
 ```kotlin
 import org.funktionale.composition.*
@@ -18,7 +18,7 @@ private val multiplyBy2 = {(i: Int)-> i * 2 }
 
 ## ```compose```
 
-the compose extension function is the exact oposite of andThen, using the result of the second function as parameter of the first one
+The compose extension function is the exact oposite of andThen, using the result of the second function as parameter of the first one
 
 ```kotlin
 [Test] fun testCompose() {
