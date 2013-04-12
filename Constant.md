@@ -1,0 +1,1 @@
+The top-level function ```constant``` receive a parameter and returns a function that always return the original parameter. (i.e. *K* in [SKI combinator calculus](http://en.wikipedia.org/wiki/SKI_combinator_calculus) )
