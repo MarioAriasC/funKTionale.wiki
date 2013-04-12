@@ -11,7 +11,7 @@ private val add5 = {(i: Int)-> i + 5 }
 private val multiplyBy2 = {(i: Int)-> i * 2 }
 
 [Test] fun testAndThen() {
-  val add5andMultiplyBy2 = add5 forwardCompose multiplyBy2
+  val add5andMultiplyBy2 = add5 forwardCompose multiplyBy2 // add5 andThen multiplyBy2
   assertEquals(add5andMultiplyBy2(2), 14) //(2 + 5) * 2
 }
 ```
