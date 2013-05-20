@@ -48,6 +48,15 @@ if(v.isRight()){
 v.fold({e -> /*Manage the error*/}) {string -> 
   foo(v.right().get())
 }
+
+//or multi-assignment
+
+val (e,string) = problematicEitherFunction()
+
+if(string != null){
+
+}
+
 ```
 
 As managing errors is the most common use of Either, a ```either``` block is available to manage code that could raise exceptions into an ```Either``` value
