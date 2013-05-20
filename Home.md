@@ -7,5 +7,8 @@ funKTionale is a library to add functional constructs and patterns to [Kotlin](h
 * [Function composition](https://github.com/MarioAriasC/funKTionale/wiki/Function-composition)
 * [Partial application](https://github.com/MarioAriasC/funKTionale/wiki/Partial-application)
 * [Currying](https://github.com/MarioAriasC/funKTionale/wiki/Currying)
+* [Reverse](https://github.com/MarioAriasC/funKTionale/wiki/Reverse)
+* [Option](https://github.com/MarioAriasC/funKTionale/wiki/Option)
+* [Either](https://github.com/MarioAriasC/funKTionale/wiki/Either)
 * [Identity](https://github.com/MarioAriasC/funKTionale/wiki/Identity)
 * [Constant](https://github.com/MarioAriasC/funKTionale/wiki/Constant)
