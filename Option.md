@@ -10,7 +10,7 @@ val aString = if(nullableString != null){
 }
 
 //With Option
-val optionString:Option<String> = foo().toOption() //toOption() is extension function
+val optionString:Option<String> = foo().toOption() //toOption() is an extension function
 
 //using when
 val aString = when(optionString){
