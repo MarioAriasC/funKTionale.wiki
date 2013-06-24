@@ -46,7 +46,7 @@ if(v.isRight()){
 
 //or use the fold function
 v.fold({e -> /*Manage the error*/}) {string -> 
-  foo(v.right().get())
+  foo(string)
 }
 
 //or multi-assignment
