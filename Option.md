@@ -30,4 +30,14 @@ val aString = optionString.fold({ "Default String" }){ it }
 
 //using getOrElse
 val aString = optionString.getOrElse{ "Default String" } 
+```
+
+There is also a extension function for ```Map<K, V>``` to get values as ```Option```
+
+```kotlin
+[Test] fun getAsOption() {
+  val map = mapOf(1 to "uno", 2 to "dos")
+  assertEquals(map.getAsOption(1), Some("uno"))
+  assertEquals(map.getAsOption(3), None<String>())
+}
 ``` 
