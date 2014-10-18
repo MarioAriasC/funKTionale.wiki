@@ -20,8 +20,10 @@ import org.funktionale.partials.*
 //use explicit typing for clarity sake
 val prefixAndPostfix: (String, String, String) -> String = {(prefix:String, x:String,postfix:String) -> "${prefix}${x}${postfix}"}  
 
+//passing just the third parameter will return a new function (String, String) -> String
 val prefixAndBang: (String, String) -> String = prefixAndPostfix(p3 = "!")
 
+//passing just the first parameter will return a new function (String) -> String
 val hello: (String) -> String = prefixAndBang(p1 = "Hello, ")
 
 assertEquals(hello("funKTionale"),"Hello, funKTionale!")
