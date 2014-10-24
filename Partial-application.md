@@ -13,7 +13,7 @@ assertEquals(hello("funKTionale"),"Hello, funKTionale!")
 
 ```
 
-Although ```partiallyX``` is explicit probably you want something more natural. funKTionale comes with several overloads for the ```invoke``` function that let you create partially applied functions in a more natural way using default parameters
+Although ```partiallyX``` is explicit probably you want something more natural. funKTionale comes with several overloads for the ```invoke``` function that let you create partially applied functions in a more natural way using named parameters
 
 ```kotlin
 import org.funktionale.partials.*
