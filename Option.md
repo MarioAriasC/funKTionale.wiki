@@ -41,3 +41,12 @@ There is also a extension function for ```Map<K, V>``` to get values as ```Optio
   assertEquals(map.option[3], None<String>())
 }
 ``` 
+Also a ```firstOption``` extension function for replacing ```firstOrNull``` 
+
+```kotlin
+[Test] fun firstOption() {
+  val l = listOf(1, 2, 3, 4, 5, 6)
+  assertEquals(l.firstOption(), Some(1))
+  assertEquals(l.firstOption { it > 2 }, Some(3))
+}
+```
