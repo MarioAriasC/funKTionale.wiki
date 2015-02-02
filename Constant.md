@@ -17,7 +17,7 @@ private fun applyTwoFunctions(i: Int, firstFunction: (Int) -> Int, secondFunctio
 
   val list = arrayListOf("foo", "bar", "baz")
 
-  val to7: (String) -> Int = constant(7) // Transform any String to and int of value 7
+  val to7: (String) -> Int = constant(7) // Transform any String to an int of value 7
         
   assertEquals(list.map(to7), arrayListOf(7, 7, 7))
 }
