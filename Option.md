@@ -3,11 +3,7 @@ Although Kotlin have an excelent support for dealing with nulls (Nullables types
 ```kotlin
 //Without Option
 val nullableString:String? = foo()
-val aString = if(nullableString != null){
-  nullableString 
-} else{
-  "Default String"
-}
+val aString = nullableString ?: "Default String"
 
 //With Option
 val optionString:Option<String> = foo().toOption() //toOption() is an extension function
