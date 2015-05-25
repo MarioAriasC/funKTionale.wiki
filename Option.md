@@ -34,7 +34,7 @@ There is also a extension function for ```Map<K, V>``` to get values as ```Optio
 [Test] fun getAsOption() {
   val map = mapOf(1 to "uno", 2 to "dos")
   assertEquals(map.option[1], Some("uno"))
-  assertEquals(map.option[3], None<String>())
+  assertEquals(map.option[3], None)
 }
 ``` 
 Also a ```firstOption``` extension function for replacing ```firstOrNull``` 
