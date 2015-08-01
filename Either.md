@@ -59,10 +59,10 @@ if(string != null){
 
 ```
 
-As managing errors is the most common use of Either, a ```either``` block is available to manage code that could raise exceptions into an ```Either``` value
+As managing errors is the most common use of Either, a ```eitherTry``` block is available to manage code that could raise exceptions into an ```Either``` value
 
 ```kotlin
-val v:Either<Exception, String> = either{
+val v:Either<Exception, String> = eitherTry{
   problematicFunction()
 }
 ```
