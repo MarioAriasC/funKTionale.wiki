@@ -31,7 +31,7 @@ val aString = optionString.getOrElse{ "Default String" }
 There is also a extension function for ```Map<K, V>``` to get values as ```Option```
 
 ```kotlin
-[Test] fun getAsOption() {
+@Test fun getAsOption() {
   val map = mapOf(1 to "uno", 2 to "dos")
   assertEquals(map.option[1], Some("uno"))
   assertEquals(map.option[3], None)
@@ -40,7 +40,7 @@ There is also a extension function for ```Map<K, V>``` to get values as ```Optio
 Also a ```firstOption``` extension function for replacing ```firstOrNull``` 
 
 ```kotlin
-[Test] fun firstOption() {
+@Test fun firstOption() {
   val l = listOf(1, 2, 3, 4, 5, 6)
   assertEquals(l.firstOption(), Some(1))
   assertEquals(l.firstOption { it > 2 }, Some(3))
