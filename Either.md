@@ -34,7 +34,6 @@ when(r){
      /*Do something boring with the exception. If you don't need the exception value
        you could use the mandatory else clause*/
   }
-  else -> //mandatory clause, never reached
 }
 
 //or
