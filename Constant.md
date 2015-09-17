@@ -11,7 +11,7 @@ private fun applyTwoFunctions(i: Int, firstFunction: (Int) -> Int, secondFunctio
   return secondFunction(x)
 }
 
-[Test] fun testConstant() {
+@Test fun testConstant() {
 
   assertEquals(applyTwoFunctions(2, add5, constant(1)), 1) //always return 1
 
