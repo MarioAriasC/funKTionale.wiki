@@ -11,7 +11,7 @@ private fun applyTwoFunctions(i: Int, firstFunction: (Int) -> Int, secondFunctio
   return secondFunction(x)
 }
 
-[Test] fun testIdentity() {
+@Test fun testIdentity() {
 
   assertEquals(applyTwoFunctions(2, add5, multiplyBy2), 14)
 
