@@ -10,7 +10,7 @@ import org.funktionale.composition.*
 private val add5 = {(i: Int)-> i + 5 }
 private val multiplyBy2 = {(i: Int)-> i * 2 }
 
-[Test] fun testAndThen() {
+@Test fun testAndThen() {
   val add5andMultiplyBy2 = add5 forwardCompose multiplyBy2 // add5 andThen multiplyBy2
   assertEquals(add5andMultiplyBy2(2), 14) //(2 + 5) * 2
 }
@@ -21,7 +21,7 @@ private val multiplyBy2 = {(i: Int)-> i * 2 }
 The compose extension function is the exact oposite of andThen, using the result of the second function as parameter of the first one
 
 ```kotlin
-[Test] fun testCompose() {
+@Test fun testCompose() {
   val multiplyBy2andAdd5 = add5 compose multiplyBy2
   assertEquals(multiplyBy2andAdd5(2), 9) // (2 * 2) + 5
 }
