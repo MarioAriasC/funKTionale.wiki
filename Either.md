@@ -28,7 +28,7 @@ fun problematicEitherFunction():Either<Exception, String>{
 }
 
 val v = problematicEitherFunction()
-when(r){
+when(v){
   is Right<String> -> foo(v.right().get()) //do something with the return value
   is Left<Exception> -> {
      /*Do something boring with the exception. If you don't need the exception value
