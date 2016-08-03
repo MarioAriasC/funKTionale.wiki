@@ -11,3 +11,5 @@ One can combine several results without stopping at the first error :
  validation.hasFailures //true
  validation.failures // listOf("Not a number", "Division by zero")
 ```
+
+Note : for Validation, Either must be taken as a right biased monad, i.e. Left is used for failures and Right for successes. 
