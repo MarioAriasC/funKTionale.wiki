@@ -1,8 +1,10 @@
-Either type is a common idiom on functional languages to manage errors. Either type is specially useful on multithreading applications.
+```Either``` type is a common idiom on functional languages to manage errors. Either type is specially useful on multithreading applications.
 
-Either<L, R> represents a value of two posibilites, Left<L> or Right<R> but no both. Traditionally the Left<L> represent an error (Could be a ```java.lang.Exception```, a message, or any other type that is considered an error in your domain) and Right<R> a correct return. (Either could be used in other scenarios, but is considered unidiomatic)
+```Either<L, R>``` represents a value of two posibilites, ```Left<L>``` or ```Right<R>``` but no both. Traditionally the ```Left<L>``` represent an error (Could be a ```java.lang.Exception```, a message, or any other type that is considered an error in your domain) and Right<R> a correct return. (Either could be used in other scenarios, but is considered unidiomatic)
 
-Either type could be specially useful in Kotlin, 'cause at this version, Kotlin functions don't declare exceptions explicitly    
+Either type could be specially useful in Kotlin, 'cause at this version, Kotlin functions don't declare exceptions explicitly
+
+This ```Either``` type is unbiased, it means that it doesn't favour any side. If you want a right-biased either type you could try ```org.funktionale.either.Disjunction```     
 
 
 ```kotlin
@@ -18,7 +20,7 @@ try{
  
 ```
 
-With Either the return type show two posible returned values
+With Either the return type show two possible returned values
 
 ```kotlin
 fun problematicEitherFunction():Either<Exception, String>{
