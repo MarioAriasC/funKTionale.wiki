@@ -14,3 +14,4 @@ funKTionale is a library to add functional constructs and patterns to [Kotlin](h
 * [Identity](https://github.com/MarioAriasC/funKTionale/wiki/Identity)
 * [Constant](https://github.com/MarioAriasC/funKTionale/wiki/Constant)
 * [Memoization](https://github.com/MarioAriasC/funKTionale/wiki/Memoization)
+* [Collection Utils](https://github.com/MarioAriasC/funKTionale/wiki/Collection-utils)
