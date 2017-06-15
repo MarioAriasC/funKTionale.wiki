@@ -23,7 +23,7 @@ try{
 With Either the return type show two possible returned values
 
 ```kotlin
-fun problematicEitherFunction():Either<Exception, String>{
+fun problematicEitherFunction(): Either<Exception, String> {
   /*If everything is ok, must be return Right(aString), if not the return must be Left(e).
     Remember that the Left side could be anything not just exceptions
   */
@@ -31,8 +31,8 @@ fun problematicEitherFunction():Either<Exception, String>{
 
 val v = problematicEitherFunction()
 when(v){
-  is Right<String> -> foo(v.right().get()) //do something with the return value
-  is Left<Exception> -> {
+  is Right -> foo(v.right().get()) //do something with the return value
+  is Left -> {
      /*Do something boring with the exception. If you don't need the exception value
        you could use the mandatory else clause*/
   }
