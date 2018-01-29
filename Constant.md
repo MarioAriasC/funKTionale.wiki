@@ -1,4 +1,4 @@
-The top-level function ```constant``` receive a parameter and returns a function that always return the original parameter. (i.e. *K* in [SKI combinator calculus](http://en.wikipedia.org/wiki/SKI_combinator_calculus))
+The top-level function, ```constant```, receives a parameter and returns a function that always returns the original parameter. (i.e. *K* in [SKI combinator calculus](http://en.wikipedia.org/wiki/SKI_combinator_calculus))
 
 ```kotlin
 import org.funktionale.utils.*
@@ -13,7 +13,7 @@ private fun applyTwoFunctions(i: Int, firstFunction: (Int) -> Int, secondFunctio
 
 @Test fun testConstant() {
 
-  assertEquals(applyTwoFunctions(2, add5, constant(1)), 1) //always return 1
+  assertEquals(applyTwoFunctions(2, add5, constant(1)), 1) // always return 1
 
   val list = arrayListOf("foo", "bar", "baz")
 
