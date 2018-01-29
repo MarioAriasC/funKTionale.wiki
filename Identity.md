@@ -17,6 +17,6 @@ private fun applyTwoFunctions(i: Int, firstFunction: (Int) -> Int, secondFunctio
 
   assertEquals(applyTwoFunctions(2, add5, identity()), 7) // Same as apply only the first function
 
-  assertEquals(applyTwoFunctions(2, identity(), identity()), 2) //No modifications
+  assertEquals(applyTwoFunctions(2, identity(), identity()), 2) // No modifications
 }
 ```
