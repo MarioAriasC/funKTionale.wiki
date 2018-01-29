@@ -1,4 +1,4 @@
-The ```Either``` type is a common idiom in functional languages to manage errors. The Either type is especially useful in multi-threaded applications.
+The ```Either``` type is a common idiom in functional languages to manage errors. The ```Either``` type is especially useful in multi-threaded applications.
 
 ```Either<L, R>``` represents a value of two possibilities; ```Left<L>``` or ```Right<R>```, but not both. Traditionally the ```Left<L>``` represents an error (Could be a ```java.lang.Exception```, a message, or any other type that is considered an error in your domain) and Right<R> a correct return. (Either could be used in other scenarios, but is not considered idiomatic)
 
