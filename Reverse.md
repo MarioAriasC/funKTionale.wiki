@@ -1,4 +1,4 @@
-The ```reverse()``` function (flip in other languages) return the same function with his parameters in reversed order
+The ```reverse()``` function (named "flip" in other languages) returns the same function with its parameters in reverse order
 
 ```kotlin
 val f = {(s:String, i:Int, l:List<Long>) -> /* */}
