@@ -11,6 +11,6 @@ One can combine several results without stopping at the first error :
  val e4 = Disjunction.left("Division by zero")
  
  val validation = Validation(e1, e2, e3, e4)
- validation.hasFailures //true
+ validation.hasFailures // true
  validation.failures // listOf("Not a number", "Division by zero")
 ```
