@@ -1,4 +1,4 @@
-Currying transform a function that takes multiple arguments and returned it as a chain of functions
+Currying transforms a function that takes multiple arguments and returns it as a chain of functions.
 
 ```kotlin
 import org.funktionale.currying.*
@@ -9,7 +9,7 @@ assertEquals(curried(2)(4), 6)
 val add5 = curried(5)
 assertEquals(add5(7), 12)
 ```
-Also you could uncurry functions
+Also you could uncurry functions:
 
 ```kotlin
 val sum2ints: (Int, Int) -> Int = { x, y -> x + y }
