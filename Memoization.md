@@ -5,11 +5,11 @@ import org.funktionale.memoization.memoize
 
 fun main(args: Array<String>) {
 
-    var fib: (Long) -> Long = { it } // Declared ahead to be used inside recursively
+    lateinit var fib: (Long) -> Long // Declared ahead to be used inside recursively
     fib = { n: Long ->
         if (n < 2) n else fib(n - 1) + fib(n - 2)
     }
-    var m: (Long) -> Long = { it }
+    lateinit var m: (Long) -> Long
     m = { n: Long ->
         if (n < 2) n else m(n - 1) + m(n - 2)
     }.memoize()
