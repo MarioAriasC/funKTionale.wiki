@@ -16,9 +16,9 @@ val aString = when(optionString){
 
 // Using isEmpty
 val aString = if(optionString.isEmpty()){
-  optionString.get()
-} else {
   "Default String"
+} else {
+  optionString.get()
 }
 
 // Using fold(ifEmpty, f), 
